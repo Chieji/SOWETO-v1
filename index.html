@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOWETO Project Analyzer</title>
+  <link rel="stylesheet" href="index.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.sh/@google/genai@^0.8.0",
+        "marked": "https://esm.sh/marked@^15.0.8"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main>
+    <h1>SOWETO Project Analyzer</h1>
+    
+    <section id="spec-section">
+      <h2>Project Specification</h2>
+      <pre><code id="project-spec"></code></pre>
+    </section>
+    
+    <section id="analysis-section">
+      <h2>Gemini's Analysis</h2>
+      <div id="analysis-output">
+        <p class="loading">Analyzing project specification...</p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="index.tsx"></script>
+</body>
+</html>
